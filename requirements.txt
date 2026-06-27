@@ -1,0 +1,8 @@
+streamlit
+plotly
+pypdf
+pandas
+numpy
+fpdf
+groq
+python-dotenv
