@@ -6,6 +6,9 @@ AI-powered resume screening platform built using Python, Streamlit, ATS scoring,
 
 https://agenticresumeai-eddwj3yziztejqpcyzru6x.streamlit.app/
 
+## Data set
+https://www.kaggle.com/datasets/snehaanbhawal/resume-dataset?resource=download
+
 ## Features
 
 * Resume Upload (PDF)
